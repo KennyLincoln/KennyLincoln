@@ -8,7 +8,7 @@
 
 *Mining Engineer & Full-Stack Python + AI Developer · Available to work in Chile and abroad*
 
-[![Portafolio](portafolio.svg)
+[![Portafolio](portafolio.svg)](https://kennylincoln.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/klbs/)
 [![Email](https://img.shields.io/badge/Email-06B6D4?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sotelobuguenokenny@gmail.com?subject=Contacto%20desde%20GitHub)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/56947722538)
