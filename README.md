@@ -35,7 +35,7 @@
 | **36 HH → 1-3 HH** por ciclo QA/QC · **+96 %** de trazabilidad | Enaex EMTS · Codelco División Gabriela Mistral · ISO 9001:2015 |
 | **80-100 personas** lideradas (aprox.) · **0 CTP** | Paradas de planta y faenas mineras |
 | **100 %** de trazabilidad de muestras | Planta piloto Jameson Cell · Minera Escondida BHP |
-| **+120 pruebas automatizadas** | Asistente IA con RAG para una ONG de agua potable |
+| **+120 pruebas automatizadas** | Asistente IA con RAG y API · Proyecto en ejecución |
 | **9 meses** de campaña AR/DDH con flujo de muestras trazable | Marimaca Copper · Proyecto Sierra Medina |
 
 ### 🛠️ Proyectos
@@ -43,7 +43,7 @@
 | Año | Proyecto | Qué resuelve | Acceso |
 |---|---|---|---|
 | 2026 | [**Portafolio profesional**](https://github.com/KennyLincoln/KennyLincoln.github.io) | Sitio bilingüe ES/EN con mi trayectoria, casos y certificados verificables | ✅ [Código](https://github.com/KennyLincoln/KennyLincoln.github.io) · [Demo](https://kennylincoln.github.io/) |
-| 2026 | [**Asistente IA · ONG de agua potable**](https://github.com/KennyLincoln/WATERisLIFE-Asistente-IA) | Asistente de IA generativa (Gemini, RAG, agentes) que responde con información propia · *en desarrollo* | 🔒 Confidencial |
+| 2026 | **Asistente IA con RAG para organización sin fines de lucro** | Asistente de IA generativa (Gemini, RAG, agentes) que responde con información interna de la organización · *en ejecución* | 🔒 Confidencial |
 | 2026 | **Trazabilidad sondajes AR-DDH** | Flujo de muestras con controles digitales, checklists y reportes técnicos · Marimaca Copper | 🔒 Confidencial |
 | 2026 | [**Bootcamp Full-Stack Python + IA**](https://github.com/KennyLincoln/Bootcamp-FullStack-Python-IA) | Mis ejercicios del bootcamp, ordenados en front-end y back-end | ✅ Código |
 | 2025 | **HACKAMINE · Minería 4.0** | 3 desafíos reales de BHP en 3 días, defendidos en Demo Day | 🔒 Confidencial |
