@@ -26,13 +26,13 @@
 
 ### 🔎 Roles que busco
 
-`Ingeniero de Operaciones / Procesos` · `Control de Calidad QA/QC` · `Analista de Datos Mineros` · `Desarrollador Python / Automatización` · `Proyectos de Minería 4.0 e IA`
+`Ingeniero de Operaciones / Procesos` · `Control de Calidad QA/QC` · `Analista de Datos Mineros` · `Desarrollador Python / Automatización` · `Analítica Avanzada de Procesos` · `Proyectos de Minería 4.0 e IA`
 
 ### 📊 Impacto medible
 
 | Resultado | Contexto |
 |---|---|
-| **36 HH → 1-3 HH** por ciclo QA/QC · **+96 %** de trazabilidad | Enaex EMTS · Codelco División Gabriela Mistral · ISO 9001:2015 |
+| **36 HH → 1-3 HH** por ciclo QA/QC · **+99 %** de trazabilidad | Enaex EMTS · Codelco División Gabriela Mistral · ISO 9001:2015 |
 | **80-100 personas** lideradas (aprox.) · **0 CTP** | Paradas de planta y faenas mineras |
 | **100 %** de trazabilidad de muestras | Planta piloto Jameson Cell · Minera Escondida BHP |
 | **+120 pruebas automatizadas** | Asistente IA con RAG y API · Proyecto en ejecución |
@@ -48,6 +48,7 @@
 | 2026 | [**Bootcamp Full-Stack Python + IA**](https://github.com/KennyLincoln/Bootcamp-FullStack-Python-IA) | Mis ejercicios del bootcamp, ordenados en front-end y back-end | ✅ Código |
 | 2025 | **HACKAMINE · Minería 4.0** | 3 desafíos reales de BHP en 3 días, defendidos en Demo Day | 🔒 Confidencial |
 | 2025 | **Soluciones Digitales para la Minería** | Data Analytics para encontrar cuellos de botella en la cadena de valor del cobre · electivo BHP · HEUMA | ✅ [Ver caso](https://kennylincoln.github.io/#proyectos) |
+| 2024 | **Desafío HEUMA · Molienda secundaria** | Modelo de regresión que predice la presión de la batería de hidrociclones (CRISP-DM, MAE y R²) · BHP CAS Analítica Avanzada | 🔒 Confidencial |
 | 2023 | [**Switch ON · Lavado sustentable**](https://github.com/KennyLincoln/Switch-ON-Lavado-Sustentable) | Reutilizar aguas grises con energías renovables en el lavado de maquinaria | 🔒 Confidencial |
 | 2022 | [**Automatización QA/QC · Enaex**](https://github.com/KennyLincoln/Memoria-Enaex-QAQC) | Sistema de calidad ISO 9001 y flujo de datos automatizado en perforación y tronadura | 🔒 Confidencial |
 
@@ -66,6 +67,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini_LLM-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 ![SAP](https://img.shields.io/badge/SAP-0FAAFF?style=flat-square&logo=sap&logoColor=white)
 
