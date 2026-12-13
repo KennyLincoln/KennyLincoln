@@ -20,7 +20,7 @@
 ### 🎯 Qué aporto a tu equipo
 
 - **Terreno + código:** experiencia en faenas de **Codelco, BHP, AMSA, Teck, Albemarle y Marimaca Copper**, y hoy desarrollo con **Python, Flask, SQL e IA generativa** (LLMs, RAG y agentes).
-- **Liderazgo en operación:** he coordinado **80-100 personas (aprox.)** en paradas de planta y faenas, con **0 CTP** y gestión HSEC bajo ISO 9001, 14001 y 45001.
+- **Liderazgo en operación:** he coordinado **100 personas (aprox.)** en paradas de planta y faenas, con **0 CTP** y gestión HSEC bajo ISO 9001, 14001 y 45001.
 - **Procesos medibles:** automatizo flujos de datos para que la calidad y la trazabilidad no dependan de planillas manuales.
 - 📍 Calama / Antofagasta, Chile · **Disponible para trabajar en Chile y el extranjero** · Turnos de faena y proyectos TI.
 
@@ -33,7 +33,7 @@
 | Resultado | Contexto |
 |---|---|
 | **36 HH → 1-3 HH** por ciclo QA/QC · **97 %** de cumplimiento geotécnico | Enaex EMTS · Codelco División Gabriela Mistral · ISO 9001:2015 |
-| **80-100 personas** lideradas (aprox.) · **0 CTP** | Paradas de planta y faenas mineras |
+| **100 personas** lideradas (aprox.) · **0 CTP** | Paradas de planta y faenas mineras |
 | **100 %** de trazabilidad de muestras | Planta piloto Jameson Cell · Minera Escondida BHP |
 | **+120 pruebas automatizadas** | Asistente IA con RAG y API · Proyecto en ejecución |
 | **9 meses** de campaña AR/DDH con flujo de muestras trazable | Marimaca Copper · Proyecto Sierra Medina |
