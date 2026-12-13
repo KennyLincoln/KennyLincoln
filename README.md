@@ -32,7 +32,7 @@
 
 | Resultado | Contexto |
 |---|---|
-| **36 HH → 1-3 HH** por ciclo QA/QC · **+99 %** de trazabilidad | Enaex EMTS · Codelco División Gabriela Mistral · ISO 9001:2015 |
+| **36 HH → 1-3 HH** por ciclo QA/QC · **97 %** de cumplimiento geotécnico | Enaex EMTS · Codelco División Gabriela Mistral · ISO 9001:2015 |
 | **80-100 personas** lideradas (aprox.) · **0 CTP** | Paradas de planta y faenas mineras |
 | **100 %** de trazabilidad de muestras | Planta piloto Jameson Cell · Minera Escondida BHP |
 | **+120 pruebas automatizadas** | Asistente IA con RAG y API · Proyecto en ejecución |
