@@ -42,10 +42,11 @@
 
 | Año | Proyecto | Qué resuelve | Acceso |
 |---|---|---|---|
-| 2026 | [**Portafolio profesional**](https://github.com/KennyLincoln/KennyLincoln.github.io) | Sitio bilingüe ES/EN con mi trayectoria, casos y certificados verificables | ✅ [Código](https://github.com/KennyLincoln/KennyLincoln.github.io) · [Demo](https://kennylincoln.github.io/) |
+| 2026 | [**Portafolio profesional**](https://github.com/KennyLincoln/KennyLincoln.github.io) | Sitio bilingüe ES/EN con mi trayectoria, casos y certificados verificables | ✅ Público |
 | 2026 | [**Asistente IA con RAG para organización sin fines de lucro**](https://github.com/KennyLincoln/Asistente-IA-RAG) | Asistente de IA generativa (Gemini, RAG, agentes) que responde con información interna de la organización · *en ejecución* | 🔒 Confidencial |
 | 2026 | [**Trazabilidad sondajes AR-DDH**](https://github.com/KennyLincoln/Trazabilidad-Sondajes-AR-DDH) | Flujo de muestras con controles digitales, checklists y reportes técnicos · Marimaca Copper | 🔒 Confidencial |
-| 2026 | [**Especialización IA Generativa · Clases**](https://github.com/KennyLincoln/ProyectoIA) | Ejercicios clase a clase: prompts, agentes, RAG, FastAPI y Docker · Skillnest · Accenture | ✅ Código |(https://github.com/KennyLincoln/Bootcamp-FullStack-Python-IA) | Mis ejercicios del bootcamp, ordenados en front-end y back-end | ✅ Código |
+| 2026 | [**Bootcamp Full-Stack Python + IA**](https://github.com/KennyLincoln/Bootcamp-FullStack-Python-IA) | Mis ejercicios del bootcamp, ordenados en front-end y back-end | ✅ Público |
+| 2026 | [**Especialización IA Generativa · Clases**](https://github.com/KennyLincoln/ProyectoIA) | Ejercicios clase a clase: prompts, agentes, RAG, FastAPI y Docker · Skillnest · Accenture | ✅ Público |
 | 2025 | [**HACKAMINE · Minería 4.0**](https://github.com/KennyLincoln/HACKAMINE-2025-Mineria-4.0) | 3 desafíos reales de BHP en 3 días, defendidos en Demo Day | 🔒 Confidencial |
 | 2025 | [**Soluciones Digitales para la Minería**](https://github.com/KennyLincoln/Soluciones-Digitales-Mineria) | Data Analytics para encontrar cuellos de botella en la cadena de valor del cobre · electivo BHP · HEUMA | ✅ Público |
 | 2024 | [**Desafío HEUMA · Molienda secundaria**](https://github.com/KennyLincoln/Desafio-HEUMA-Molienda) | Modelo de regresión que predice la presión de la batería de hidrociclones (CRISP-DM, MAE y R²) · BHP CAS Analítica Avanzada | 🔒 Confidencial |
