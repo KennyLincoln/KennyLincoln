@@ -49,7 +49,7 @@
 | 2026 | [**Trazabilidad sondajes AR-DDH**](https://github.com/KennyLincoln/Trazabilidad-Sondajes-AR-DDH) | Flujo de muestras con controles digitales, checklists y reportes técnicos · Marimaca Copper | 🔒 Confidencial |
 | 2025 | [**HACKAMINE · Minería 4.0**](https://github.com/KennyLincoln/HACKAMINE-2025-Mineria-4.0) | 3 desafíos reales de BHP en 3 días, defendidos en Demo Day | 🔒 Confidencial |
 | 2025 | [**Soluciones Digitales para la Minería**](https://github.com/KennyLincoln/Soluciones-Digitales-Mineria) | Data Analytics para encontrar cuellos de botella en la cadena de valor del cobre · electivo BHP · HEUMA | ✅ Público |
-| 2024 | [**Desafío HEUMA · Molienda secundaria**](https://github.com/KennyLincoln/Desafio-HEUMA-Molienda) | Modelo de regresión que predice la presión de la batería de hidrociclones (CRISP-DM, MAE y R²) · BHP CAS Analítica Avanzada | 🔒 Confidencial |
+| 2024 | [**Desafío HEUMA · Molienda secundaria**](https://github.com/KennyLincoln/Desafio-HEUMA-2024-Molienda) | Modelo de regresión que predice la presión de la batería de hidrociclones (CRISP-DM, MAE y R²) · BHP CAS Analítica Avanzada | 🔒 Confidencial |
 | 2023 | [**Switch ON · Lavado sustentable**](https://github.com/KennyLincoln/Switch-ON-Lavado-Sustentable) | Reutilizar aguas grises con energías renovables en el lavado de maquinaria | 🔒 Confidencial |
 | 2022 | [**Automatización QA/QC · Enaex**](https://github.com/KennyLincoln/Memoria-Enaex-QAQC) | Sistema de calidad ISO 9001 y flujo de datos automatizado en perforación y tronadura | 🔒 Confidencial |
 
