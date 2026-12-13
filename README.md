@@ -2,7 +2,7 @@
 
 # Kenny Lincoln Bugueño Sotelo
 
-### Ingeniero de Ejecución en Minas · Desarrollador Full-Stack Python + IA
+### Ingeniero de Ejecución en Minas · Desarrollador Full-Stack Python & Especialista en IA Aplicada
 
 **Conecto la operación minera en terreno con datos, automatización e IA para mejorar la seguridad, la trazabilidad y la toma de decisiones.**
 
