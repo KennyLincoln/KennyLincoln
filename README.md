@@ -26,7 +26,9 @@
 
 ### 🔎 Roles que busco
 
-`Ingeniero de Operaciones / Procesos` · `Control de Calidad QA/QC` · `Analista de Datos Mineros` · `Desarrollador Python / Automatización` · `Analítica Avanzada de Procesos` · `Proyectos de Minería 4.0 e IA`
+**Perfil híbrido: supervisión en terreno + datos para decidir mejor.**
+
+`Supervisor de Operaciones` · `Especialista HSS / Sala de Control` · `Control de Calidad QA/QC` · `Especialista en Mejora Continua` · `Analista de Procesos y Datos Mineros` · `Analítica Avanzada · Minería 4.0 e IA`
 
 ### 📊 Impacto medible
 
