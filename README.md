@@ -47,7 +47,6 @@
 | Año | Proyecto | Qué resuelve | Acceso |
 |---|---|---|---|
 | 2026 | [**Gota · chat IA de WATERisLIFE**](https://kennylincoln.github.io/gota-waterislife/) | Chatbot con RAG que responde sobre la ONG solo con sus documentos oficiales, citando la fuente · ES/EN · *demo en vivo* | ✅ Demo pública · 🔒 servicio IA privado |
-| 2026 | **Sitio web WIL · WATERisLIFE** | Sitio de la organización en WordPress (PHP, MySQL, JavaScript, HTML, CSS) | 🔒 Privado |
 | 2026 | [**Especialización IA Generativa**](https://github.com/KennyLincoln/ProyectoIA) | Prompts con salida JSON, agentes, RAG con Chroma, FastAPI y Docker · Skillnest · Accenture | ✅ Público |
 | 2026 | [**Bootcamp Full-Stack Python + IA**](https://github.com/KennyLincoln/Bootcamp-FullStack-Python-IA) | Ejercicios de front-end y back-end (Flask, MySQL) | ✅ Público |
 | 2026 | [**Portafolio profesional**](https://github.com/KennyLincoln/KennyLincoln.github.io) | Sitio bilingüe ES/EN con trayectoria, casos y certificados verificables | ✅ Público |
